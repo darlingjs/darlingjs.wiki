@@ -1,6 +1,4 @@
-## Quick Start
-
-### Creating the World
+# Creating the World
 
 Create the World for Box2D experiments
 
@@ -27,7 +25,7 @@ var world = darlingjs.world('myGame', [
 
 *Every darlingjs modules start with prefix 'ng', for example: 'ngPhysics'.*
 
-### Add systems
+# Add systems
 
 add physics simulation system
 
@@ -85,7 +83,7 @@ world.$add('ngBox2DDraggable', {
 });
 ```
 
-### Create Entity
+# Create Entity
 
 Create entity of draggable box and add it to the world
 
@@ -121,7 +119,7 @@ darlingjs.$e('box', ['ng2D', 'ng2DSize', 'ngPhysics', 'ngDraggable']}
 
 ```
 
-### Start The Game
+# Start The Game
 
 To run update of game the world 60 times in second just use:
 
@@ -135,11 +133,11 @@ One frame emulation:
 world.$update(1/60);
 ```
 
-### Create custom system with custom component
+# Create custom system with custom component
 
 Create system that automaticaly increase life of any entities with 'ngLife' and 'lifeHealer' components. So you if you want to heal some entity you can just add 'lifeHealer' component to it.
 
-#### Usage
+## Usage
 
 ```javascript
 //start healing entity
@@ -151,7 +149,7 @@ entity.$add('healer');
 entity.$remove('healer');
 ```
 
-#### Define component and system
+## Define component and system
 
 ```javascript
 
