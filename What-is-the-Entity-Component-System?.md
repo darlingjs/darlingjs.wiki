@@ -11,6 +11,7 @@
 * [Entity/Component Game Design: A Primer](http://piemaster.net/2011/07/entity-component-primer/)
 * [Game entity management system – part 2](http://mtnphil.wordpress.com/2011/11/29/game-entity-management-system-part-2/) by Philip Fortier
 * [Lostcast 27: Entity/Component Proponents](http://www.lostdecadegames.com/lostcast-27/);
+* [How Does an Entity System Work?](http://alecmce.com/library/how-does-an-entity-system-work) on Haxe by Alec McEachran.
 
 # Practice
 
