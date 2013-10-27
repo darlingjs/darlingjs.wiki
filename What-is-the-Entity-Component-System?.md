@@ -3,7 +3,7 @@
 > **Entity-component-system (ECS)** is a software architecture pattern that separates the functionality into individual components that are mostly independent of one another. Composition is used instead of inheritance. The entity is a general purpose object. Usually, it only consists of a unique id and a container. The component consists of a minimal set of data needed for a specific purpose. Systems are single purpose functions that take a set of entities which have a specific component (or set of components) and update them.
 [from Wikipedia](http://en.wikipedia.org/wiki/Entity_component_system)
 
-* [What is an entity framework?](http://www.richardlord.net/blog/what-is-an-entity-framework) by Richard Lord [ru](http://habrahabr.ru/post/197920)
+* [What is an entity framework?](http://www.richardlord.net/blog/what-is-an-entity-framework) by Richard Lord / [in russian](http://habrahabr.ru/post/197920)
 * [Why user an entity framework?](http://www.richardlord.net/blog/why-use-an-entity-framework) by Richard Lord
 * [Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/) by Mick West.
 * [Anatomy of a knockout](http://www.chris-granger.com/2012/12/11/anatomy-of-a-knockout/) by Chris Granger.
