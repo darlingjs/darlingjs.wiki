@@ -9,6 +9,9 @@ https://github.com/carla-simulator/carla Open-source simulator for autonomous dr
 http://coach.nervanasys.com/ Reinforcement Learning Coach by Intel
 * OpenAI Gym
 
+https://github.com/openai/gym
+A toolkit for developing and comparing reinforcement learning algorithms.
+
 # Game Env
 
 https://github.com/mgbellemare/Arcade-Learning-Environment The Arcade Learning Environment (ALE) -- a platform for AI research.
